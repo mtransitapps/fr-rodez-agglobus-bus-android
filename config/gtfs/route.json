@@ -1,9 +1,20 @@
 {
     "default_route_id_enabled": true,
-    "use_route_short_name_for_route_id": true,
+    "use_route_short_name_for_route_id": false,
     "default_route_long_name_enabled": true,
+    "route_long_name_cleaners": [
+        {
+            "regex": "\\s*-\\s*",
+            "replacement": " - "
+        }
+    ],
     "direction_finder_enabled": true,
     "trip_headsign_remove_via": true,
-    "trip_headsign_cleaners": [],
+    "trip_headsign_cleaners": [
+        {
+            "regex": "\\s*-\\s*",
+            "replacement": " - "
+        }
+    ],
     "stop_name_cleaners": []
 }
