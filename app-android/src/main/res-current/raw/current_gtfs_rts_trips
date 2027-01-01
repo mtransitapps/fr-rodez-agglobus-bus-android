@@ -1,39 +1,87 @@
-101,0,'Druelle Bourg',1
-100,0,'Musee',1
-200,0,'Estreniol',2
-201,0,'Maison Neuve',2
-300,0,'Maison Neuve - Gare - Ctr Ville',3
-400,0,'Musee',4
-401,0,'Stade De Luc',4
-500,0,'Les Albatros',5
-501,0,'Place Foch',5
-601,0,'Musee',6
-600,0,'Stade Istournet',6
-700,0,'Place Foch',7
-801,0,'Cathedrale',8
-800,0,'Estreniol',8
-900,0,'Monument Resistance',9
-901,0,'Musee',9
-1001,0,'Luc Fontaine 3',10
-1000,0,'Musee',10
-1100,0,'Circuit Vert',11
-1200,0,'Hopital',12
-1201,0,'Les Capucines',12
-1301,0,'Hopital',13
-1300,0,'Les Capucines',13
-1400,0,'Cathedrale',14
-1401,0,'Gare Sncf',14
-1500,0,'Hopital',15
-1501,0,'Les Capucines',15
-1600,0,'Gare Sncf',16
-1601,0,'Les Capucines',16
-1700,0,'Les Potiers',17
-1701,0,'Place Foch',17
-1801,0,'Musee',18
-1800,0,'Olemps Mairie',18
-1900,0,'Place Foch',19
-2000,0,'Le Mail',20
-2001,0,'Olemps Croix',20
-2101,0,'Cathedrale',21
-2100,0,'Les Albatros',21
-2200,0,'Place Foch',22
+101,0,'Estreniol',1
+100,0,'Maison Neuve',1
+200,0,'Musee',2
+201,0,'Stade Istournet',2
+301,0,'Scolaire Primaube Retour',3
+400,0,'Am',4
+401,0,'Pm',4
+501,0,'Cathedrale',5
+500,0,'Gare Sncf',5
+600,0,'Am',6
+601,0,'Pm',6
+700,0,'Agglobus',7
+800,0,'Am',8
+801,0,'Pm',8
+900,0,'Am',9
+901,0,'Pm',9
+1000,0,'Cathedrale',10
+1001,0,'Les Palombes',10
+1100,0,'Am',11
+1101,0,'Pm',11
+1200,0,'Am',12
+1201,0,'Pm',12
+1300,0,'Am',13
+1301,0,'Pm',13
+1401,0,'Monument Resistance',14
+1400,0,'Musee',14
+1501,0,'Hopital',15
+1500,0,'Les Capucines',15
+1601,0,'Gare Sncf',16
+1600,0,'Les Capucines',16
+1700,0,'Am',17
+1701,0,'Pm',17
+1800,0,'Am',18
+1801,0,'Pm',18
+1900,0,'Musee',19
+1901,0,'Olemps Mairie',19
+2000,0,'Agglobus',20
+2100,0,'Scolaire Primaube Stade 22',21
+2200,0,'Am',22
+2201,0,'Pm',22
+2301,0,'Les Palombes',23
+2300,0,'Place Foch',23
+2401,0,'Scolaire Malan Monastere',24
+2500,0,'Agglobus',25
+2600,0,'Pole Mouline',26
+2601,0,'Segala',26
+2700,0,'Am',27
+2701,0,'Pm',27
+2800,0,'Druelle Bourg',28
+2801,0,'Musee',28
+2900,0,'Agglobus',29
+3001,0,'Musee',30
+3000,0,'Stade De Luc',30
+3101,0,'Les Palombes',31
+3100,0,'Place Foch',31
+3200,0,'Am',32
+3201,0,'Pm',32
+3300,0,'Agglobus',33
+3400,0,'Cathedrale',34
+3401,0,'Estreniol',34
+3500,0,'Am',35
+3501,0,'Pm',35
+3600,0,'Agglobus',36
+3701,0,'Les Potiers',37
+3700,0,'Place Foch',37
+3800,0,'Am',38
+3801,0,'Pm',38
+3901,0,'Le Mail',39
+3900,0,'Olemps Croix',39
+4000,0,'Am',40
+4001,0,'Pm',40
+4100,0,'Am',41
+4101,0,'Pm',41
+4200,0,'Am',42
+4201,0,'Pm',42
+4300,0,'Luc Fontaine 3',43
+4301,0,'Musee',43
+4401,0,'Hopital',44
+4400,0,'Les Capucines',44
+4500,0,'Primaube Naujac - Pole Mouline',45
+4600,0,'Am',46
+4601,0,'Pm',46
+4700,0,'Am',47
+4701,0,'Pm',47
+4800,0,'Caussanel - Capelle St Martin - Pole Mouline',48
+4901,0,'Cassagnettes',49
+4900,0,'Pole Mouline',49

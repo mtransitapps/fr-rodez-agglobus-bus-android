@@ -1,22 +1,49 @@
-1,'E','Druelle - Place Foch','804000',49,3
-2,'G','Sebazac','BF00BF',50,3
-3,'A','Maison Neuve - Gare - Ctr Ville','0000FF',51,3
-4,'I','Luc - Rodez','BFBFBF',52,3
-5,'C','Palombes - 122 ° RI - Ctr Ville','FFB300',53,3
-6,'K1','K1','',54,3
-7,'L VIOLET','Circuit Violet','BF00BF',55,3
-8,'G2','G2','',56,3
-9,'K','Rodez - Ste Radegonde','FF00FF',57,3
-10,'J','La Primaube - Luc','808080',1567,3
-11,'L-VERT','Circuit Vert','',1568,3
-12,'DIM','Dimanche Et Jours Feries','000000',1569,3
-13,'FERIE','Ferie','',1570,3
-14,'MAT','Matin','FF00FF',1571,3
-15,'S','Hopital - Ctr Ville - Quatre Saisons','BF00BF',1572,3
+1,'G','Sebazac','BF00BF',49,3
+2,'K1','K1','',50,3
+3,'SATPS 24','Scolaire La Primaube Retour','',51,3
+4,'SATPS 51','Scolaire Hauts De Floyrac','',52,3
+5,'MAT','Matin','FF00FF',53,3
+6,'SATPS 12','Scolaire Toizac','',54,3
+7,'SATPS 52','Scolaire Costes Rouges 52','',55,3
+8,'SATPS 25','Ruols - Pole Mouline','',56,3
+9,'SATPS 62','Scolaire La Roque 62','',57,3
+10,'D','Palombes - Quatre Saisons - Cathedrale','00B300',1567,3
+11,'SATPS13','Scolaire Planques - Bouldou','',1568,3
+12,'SATPS 83','Scolaire Sebazac Dep Cayres','',1569,3
+13,'SATPS 85','Scolaire Sebazac Pasiments','',1570,3
+14,'K','Rodez - Ste Radegonde','FF00FF',1571,3
+15,'DIM','Dimanche Et Jours Feries','000000',1572,3
 16,'F','Gare Sncf - Quatre Saisons','00B3B3',1573,3
-17,'M','Saint Felix - Bel Air','B3B300',1574,3
-18,'H','Le Monastere - Olemps','FF8080',1575,3
-19,'L ROUGE','Circuit Rouge','FF0000',1576,3
-20,'B','Bourran - Place Foch - Olemps','FF0000',1598,3
-21,'D','Palombes - Quatre Saisons - Cathedrale','00B300',1599,3
-22,'L-ORANGE','Circuit Orange','FFB300',1600,3
+17,'SATPS 11','Scolaire Le Pas - Pole Gare','',1574,3
+18,'SATPS 71','Ste Radegonde','',1575,3
+19,'H','Le Monastere - Olemps','FF8080',1576,3
+20,'L ROUGE','Circuit Rouge','FF0000',1598,3
+21,'SATPS 22','Scolaire La Primaube Stade 22','',1599,3
+22,'SATPS 84','Scolaire Sebazac Cayres','',1600,3
+23,'SATPS 54','Satps Renfort Cd','',1601,3
+24,'SATPS 43','Scolaire Malan Monastere','',1602,3
+25,'L-ORANGE','Circuit Orange','FFB300',1603,3
+26,'SATPS 31','Scolaire Monastere','',1604,3
+27,'SATPS 44','Scolaire Toizac Primaire','',1605,3
+28,'E','Druelle - Place Foch','804000',1606,3
+29,'A','Maison Neuve - Gare - Ctr Ville','0000FF',1607,3
+30,'I','Luc - Rodez','BFBFBF',1629,3
+31,'C','Palombes - 122 ° RI - Ctr Ville','FFB300',1630,3
+32,'SATPS 53','Saint Mayme - Pole Gare','',1631,3
+33,'L VIOLET','Circuit Violet','BF00BF',1632,3
+34,'G2','G2','',1633,3
+35,'SATPS 72','Liaison Iniere','',1634,3
+36,'L-VERT','Circuit Vert','',1635,3
+37,'M','Saint Felix - Bel Air','B3B300',1636,3
+38,'SATPS 61','Scolaire Bel Air 61','',1637,3
+39,'B','Bourran - Place Foch - Olemps','FF0000',1638,3
+40,'SATPS 26','Lax - Pole Mouline','',1660,3
+41,'SATPS 14','Capelle - Le Bouldou','',1661,3
+42,'SATPS 41','Scolaire Olemps 41','',1662,3
+43,'J','La Primaube - Luc','808080',1663,3
+44,'S','Hopital - Ctr Ville - Quatre Saisons','BF00BF',1664,3
+45,'SATPS 21','Primaube Naujac - Pole Mouline','',1665,3
+46,'SATPS 82','Scolaire Concoures 82','',1666,3
+47,'SATPS 81','Scolaire Onet L''Eglise 81','',1667,3
+48,'SATPS 23','Caussanel - Capelle St Martin - Pole Mouline','',1668,3
+49,'SATPS 42','Malan','',1669,3

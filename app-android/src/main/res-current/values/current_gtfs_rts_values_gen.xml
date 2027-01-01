@@ -3,10 +3,10 @@
 <resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation,TypographyDashes,Typos">
     <bool name="current_gtfs_rts_schedule_available">true</bool>
     <bool name="current_gtfs_rts_frequency_available">false</bool>
-    <string name="current_gtfs_rts_area_min_lat">44.287290359570264</string>
-    <string name="current_gtfs_rts_area_max_lat">44.40519354137021</string>
-    <string name="current_gtfs_rts_area_min_lng">2.505544307284786</string>
-    <string name="current_gtfs_rts_area_max_lng">2.6291803827899356</string>
-    <integer name="current_gtfs_rts_first_departure_in_sec">1788149400</integer><!-- 2026/08/31 06:10:00 CEST -->
-    <integer name="current_gtfs_rts_last_departure_in_sec">1799013900</integer><!-- 2027/01/03 23:05:00 CET -->
+    <string name="current_gtfs_rts_area_min_lat">44.28347189523681</string>
+    <string name="current_gtfs_rts_area_max_lat">44.44788028966904</string>
+    <string name="current_gtfs_rts_area_min_lng">2.4127200488297196</string>
+    <string name="current_gtfs_rts_area_max_lng">2.6571636225938664</string>
+    <integer name="current_gtfs_rts_first_departure_in_sec">1797829800</integer><!-- 2026/12/21 06:10:00 CET -->
+    <integer name="current_gtfs_rts_last_departure_in_sec">1814735100</integer><!-- 2027/07/04 23:05:00 CEST -->
 </resources>
